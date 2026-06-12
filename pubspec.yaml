@@ -1,0 +1,27 @@
+name: pelaporan_lapangan
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.1.2
+  geolocator: ^13.0.1
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  sqflite_common_ffi: any
+  sqflite_common_ffi_web: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
